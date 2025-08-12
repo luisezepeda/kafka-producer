@@ -1,0 +1,11 @@
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\config\KafkaProducerConfig.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\controller\MessageController.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\model\KafkaMessage.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\model\Contact.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\model\Headers.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\service\MessageProducerService.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\model\Payload.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\KafkaProducerApplication.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\model\Identifier.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\model\Detail.java
+c:\Users\luisz\Documents\santander\services\kafka-mdp\kafka-producer\src\main\java\com\kafka\producer\model\Client.java
